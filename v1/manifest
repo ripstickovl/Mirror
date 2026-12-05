@@ -1,19 +1,19 @@
 {
-    "version":  "3.1.29",
-    "seq":  30129,
+    "version":  "3.1.30",
+    "seq":  30130,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804282494,
+    "expires":  1804286371,
     "exe":  {
-                "url":  "cs2_esp-3.1.29.exe",
-                "sha256":  "b3b31b8325ac59f330f48706273e9994b8f43b1bac58184abfd5c2bd5d8682b4",
-                "size":  464384
+                "url":  "cs2_esp-3.1.30.exe",
+                "sha256":  "9ab8000fa56eadf9b5d4f0af3cb8f662b19690a2ee7101f41bc6dfd12bffbcbc",
+                "size":  464896
             },
-    "notes":  "3.1.29: security pass - verified client before launch, signed offsets channel, hardened shop bot",
+    "notes":  "клиент без прав администратора больше не висит невидимым процессом",
     "loader":  {
-                   "version":  "3.1.29",
-                   "url":  "loader-3.1.29.exe",
-                   "sha256":  "b3aeb2301f653c1d2ad2f8780e334c66b7b4ae7b9fff2c5d18863d4f738fe3b4",
-                   "size":  220672
+                   "version":  "3.1.30",
+                   "url":  "loader-3.1.30.exe",
+                   "sha256":  "d3da35851ce013675ef5572de2cce6f6650d3608c83e777bd94168a18bb4e4b0",
+                   "size":  221184
                }
 }
