@@ -1,19 +1,19 @@
 {
-    "version":  "3.1.30",
-    "seq":  30130,
+    "version":  "3.1.31",
+    "seq":  30131,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804286371,
+    "expires":  1804288454,
     "exe":  {
-                "url":  "cs2_esp-3.1.30.exe",
-                "sha256":  "9ab8000fa56eadf9b5d4f0af3cb8f662b19690a2ee7101f41bc6dfd12bffbcbc",
+                "url":  "cs2_esp-3.1.31.exe",
+                "sha256":  "b9cf8cb95d03fa039bd82359c6a4d957420f2a7e029874be4a6b57f1411468aa",
                 "size":  464896
             },
-    "notes":  "клиент без прав администратора больше не висит невидимым процессом",
+    "notes":  "отрисовка: меньше задержки на высоком фпс, боксы не прыгают при резком движении",
     "loader":  {
-                   "version":  "3.1.30",
-                   "url":  "loader-3.1.30.exe",
-                   "sha256":  "d3da35851ce013675ef5572de2cce6f6650d3608c83e777bd94168a18bb4e4b0",
+                   "version":  "3.1.31",
+                   "url":  "loader-3.1.31.exe",
+                   "sha256":  "83bf2600fdd3f4f45402e90cd41b87d7c1731838956d2574b27c02bf71c39467",
                    "size":  221184
                }
 }
