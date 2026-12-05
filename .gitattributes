@@ -1,0 +1,3 @@
+# the loader verifies a detached signature over the exact bytes of these files.
+# any eol transformation breaks it, so nothing here is text.
+* -text
