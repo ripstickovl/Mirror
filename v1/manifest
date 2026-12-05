@@ -1,19 +1,19 @@
 {
-    "version":  "3.1.31",
-    "seq":  30131,
+    "version":  "3.1.32",
+    "seq":  30132,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804288454,
+    "expires":  1804288807,
     "exe":  {
-                "url":  "cs2_esp-3.1.31.exe",
-                "sha256":  "b9cf8cb95d03fa039bd82359c6a4d957420f2a7e029874be4a6b57f1411468aa",
-                "size":  464896
+                "url":  "cs2_esp-3.1.32.exe",
+                "sha256":  "d3c4d33b0055c4dac8cd067173289d0f0ad5fdc72713a42fa264e5f98a636254",
+                "size":  469504
             },
-    "notes":  "отрисовка: меньше задержки на высоком фпс, боксы не прыгают при резком движении",
+    "notes":  "предсказание движения боксов на высоком фпс",
     "loader":  {
-                   "version":  "3.1.31",
-                   "url":  "loader-3.1.31.exe",
-                   "sha256":  "83bf2600fdd3f4f45402e90cd41b87d7c1731838956d2574b27c02bf71c39467",
+                   "version":  "3.1.32",
+                   "url":  "loader-3.1.32.exe",
+                   "sha256":  "2fc8192ddc75e7abf4e6ce2cbc9c54ed357307b560232de6c6575fe81751cb50",
                    "size":  221184
                }
 }
