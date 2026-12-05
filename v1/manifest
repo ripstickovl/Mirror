@@ -1,19 +1,19 @@
 {
-    "version":  "3.1.28",
-    "seq":  30128,
+    "version":  "3.1.29",
+    "seq":  30129,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804253698,
+    "expires":  1804282494,
     "exe":  {
-                "url":  "cs2_esp-3.1.28.exe",
-                "sha256":  "224a65570fc0e4739e357ebea34d46f08147a46f9ce1e7478ddcbc2dc9f42a11",
-                "size":  462848
+                "url":  "cs2_esp-3.1.29.exe",
+                "sha256":  "b3b31b8325ac59f330f48706273e9994b8f43b1bac58184abfd5c2bd5d8682b4",
+                "size":  464384
             },
-    "notes":  "3.1.28: discrete gpu for the overlay, gdi fallback when the device keeps failing",
+    "notes":  "3.1.29: security pass - verified client before launch, signed offsets channel, hardened shop bot",
     "loader":  {
-                   "version":  "3.1.28",
-                   "url":  "loader-3.1.28.exe",
-                   "sha256":  "212116f8a3e3c5afdfefd52b9b65e48094cb1668dfcd2a70ab07d4e926a6e5f7",
-                   "size":  216576
+                   "version":  "3.1.29",
+                   "url":  "loader-3.1.29.exe",
+                   "sha256":  "b3aeb2301f653c1d2ad2f8780e334c66b7b4ae7b9fff2c5d18863d4f738fe3b4",
+                   "size":  220672
                }
 }
