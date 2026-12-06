@@ -1,19 +1,19 @@
 {
-    "version":  "3.2.0",
-    "seq":  30200,
+    "version":  "3.3.0",
+    "seq":  30300,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804372625,
+    "expires":  1804374088,
     "exe":  {
-                "url":  "cs2_esp-3.2.0.exe",
-                "sha256":  "9a939cfb6e6eafe42b92487959a9577304b7405086a4a7f558081ac18ca761e8",
-                "size":  546816
+                "url":  "cs2_esp-3.3.0.exe",
+                "sha256":  "267b9db1acce41cc726c27c9b2176faee13d4198f98f36501aa62271f0f2c265",
+                "size":  611840
             },
-    "notes":  "траектория гранат: трейл, дуга, таймер, площадь дыма и превью броска",
+    "notes":  "точка падения по геометрии карты: кольцо и крест на земле, навигация из установки игрока",
     "loader":  {
-                   "version":  "3.2.0",
-                   "url":  "loader-3.2.0.exe",
-                   "sha256":  "a7d98b098556a696f2c935338b1aa3302f2659c0afddaabcc36651d51ddda939",
-                   "size":  221696
+                   "version":  "3.3.0",
+                   "url":  "loader-3.3.0.exe",
+                   "sha256":  "bb84c0b621420c617bfc98b3e7c9d6b791aff9ca62c9c989c865c5df76ebaa7c",
+                   "size":  222208
                }
 }
