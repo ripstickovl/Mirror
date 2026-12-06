@@ -1,19 +1,19 @@
 {
-    "version":  "3.3.3",
-    "seq":  30303,
+    "version":  "3.3.4",
+    "seq":  30304,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804376564,
+    "expires":  1804376906,
     "exe":  {
-                "url":  "cs2_esp-3.3.3.exe",
-                "sha256":  "d3332fd2178ffbea6605ea3b4a8eb4c406759f604784d13d1c603d58777ed16a",
-                "size":  613888
+                "url":  "cs2_esp-3.3.4.exe",
+                "sha256":  "6bed7408af484c3d61128e19d660407a17f06ff71054b814d47ade05d6363e40",
+                "size":  623104
             },
-    "notes":  "смещения гранат взяты из схемы дампера: дуга, линия броска и таймер впервые читают настоящие поля",
+    "notes":  "линия броска как в игре: чистая, плотная, до земли",
     "loader":  {
-                   "version":  "3.3.3",
-                   "url":  "loader-3.3.3.exe",
-                   "sha256":  "61532ee09b442b8edb191739ba32c7abeaa4f2976c4a72a460c0f72f90941945",
+                   "version":  "3.3.4",
+                   "url":  "loader-3.3.4.exe",
+                   "sha256":  "f603ea5cf27abd57292473b872d953107dbe44fa39f6af550ddfac623c95537c",
                    "size":  222208
                }
 }
