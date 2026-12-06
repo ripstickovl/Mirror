@@ -1,19 +1,19 @@
 {
-    "version":  "3.3.4",
-    "seq":  30304,
+    "version":  "3.3.5",
+    "seq":  30305,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804376906,
+    "expires":  1804377309,
     "exe":  {
-                "url":  "cs2_esp-3.3.4.exe",
-                "sha256":  "6bed7408af484c3d61128e19d660407a17f06ff71054b814d47ade05d6363e40",
-                "size":  623104
+                "url":  "cs2_esp-3.3.5.exe",
+                "sha256":  "9a654cc66aaedcc73a3dbc6a6fcd2959bac9d5159add35d16373124086f2ae2a",
+                "size":  628224
             },
-    "notes":  "линия броска как в игре: чистая, плотная, до земли",
+    "notes":  "круг радиуса лежит на полу, маркер падения прижат к поверхности",
     "loader":  {
-                   "version":  "3.3.4",
-                   "url":  "loader-3.3.4.exe",
-                   "sha256":  "f603ea5cf27abd57292473b872d953107dbe44fa39f6af550ddfac623c95537c",
+                   "version":  "3.3.5",
+                   "url":  "loader-3.3.5.exe",
+                   "sha256":  "77f8bbe0ae94458eed96084e09de592cee635961f420544be58da5fad8b3c30c",
                    "size":  222208
                }
 }
