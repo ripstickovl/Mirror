@@ -1,19 +1,19 @@
 {
-    "version":  "3.3.6",
-    "seq":  30306,
+    "version":  "3.3.7",
+    "seq":  30307,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804377642,
+    "expires":  1804378039,
     "exe":  {
-                "url":  "cs2_esp-3.3.6.exe",
-                "sha256":  "9d27f93f1211c0c633d80e5b5e5198a3b1592f49a6011dbc3fa1336bcb25a457",
-                "size":  630272
+                "url":  "cs2_esp-3.3.7.exe",
+                "sha256":  "9bfcd856723824b60c1192f585da6e906d085a728b5140cebc2e5f35c222cbb1",
+                "size":  630784
             },
-    "notes":  "кольцо держится пола и рисуется шире",
+    "notes":  "приземлилась — ничего не рисуем, круг только у дыма и никогда ниже пола",
     "loader":  {
-                   "version":  "3.3.6",
-                   "url":  "loader-3.3.6.exe",
-                   "sha256":  "46d900df2140d917d2e2ba263999519535358188ca10d0b52047657b0608b00d",
+                   "version":  "3.3.7",
+                   "url":  "loader-3.3.7.exe",
+                   "sha256":  "32a8acd7ffa6fdb4ec061ad9966df771be4988de902cb389c698d8e16ad1a950",
                    "size":  222208
                }
 }
