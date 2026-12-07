@@ -1,19 +1,19 @@
 {
-    "version":  "3.3.5",
-    "seq":  30305,
+    "version":  "3.3.6",
+    "seq":  30306,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804377309,
+    "expires":  1804377642,
     "exe":  {
-                "url":  "cs2_esp-3.3.5.exe",
-                "sha256":  "9a654cc66aaedcc73a3dbc6a6fcd2959bac9d5159add35d16373124086f2ae2a",
-                "size":  628224
+                "url":  "cs2_esp-3.3.6.exe",
+                "sha256":  "9d27f93f1211c0c633d80e5b5e5198a3b1592f49a6011dbc3fa1336bcb25a457",
+                "size":  630272
             },
-    "notes":  "круг радиуса лежит на полу, маркер падения прижат к поверхности",
+    "notes":  "кольцо держится пола и рисуется шире",
     "loader":  {
-                   "version":  "3.3.5",
-                   "url":  "loader-3.3.5.exe",
-                   "sha256":  "77f8bbe0ae94458eed96084e09de592cee635961f420544be58da5fad8b3c30c",
+                   "version":  "3.3.6",
+                   "url":  "loader-3.3.6.exe",
+                   "sha256":  "46d900df2140d917d2e2ba263999519535358188ca10d0b52047657b0608b00d",
                    "size":  222208
                }
 }
