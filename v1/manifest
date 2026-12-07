@@ -1,19 +1,19 @@
 {
-    "version":  "3.3.8",
-    "seq":  30308,
+    "version":  "3.3.9",
+    "seq":  30309,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804378320,
+    "expires":  1804378475,
     "exe":  {
-                "url":  "cs2_esp-3.3.8.exe",
-                "sha256":  "ceccae5f139109f5a5425c5e6ee118e8c8483b9ed2a273d4c743b98e845be1e4",
+                "url":  "cs2_esp-3.3.9.exe",
+                "sha256":  "8eee7b44d1a69331cddb2b95650c88686a9c2c7c64c5151beb51166349f50306",
                 "size":  631296
             },
-    "notes":  "линия заканчивается на поверхности, а не в земле",
+    "notes":  "линия обрывается там, где уходит в землю",
     "loader":  {
-                   "version":  "3.3.8",
-                   "url":  "loader-3.3.8.exe",
-                   "sha256":  "d746fc0d55c6df773180a8e085c09883a2a09c64c083e8062f918003b28abed3",
+                   "version":  "3.3.9",
+                   "url":  "loader-3.3.9.exe",
+                   "sha256":  "d3a44347b9bab15f9cc0383b3061f0f5dab4907d08b0190324f3e0c98e7fc139",
                    "size":  222208
                }
 }
