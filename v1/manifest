@@ -1,19 +1,19 @@
 {
-    "version":  "3.3.9",
-    "seq":  30309,
+    "version":  "3.4.0",
+    "seq":  30400,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804378475,
+    "expires":  1804379018,
     "exe":  {
-                "url":  "cs2_esp-3.3.9.exe",
-                "sha256":  "8eee7b44d1a69331cddb2b95650c88686a9c2c7c64c5151beb51166349f50306",
-                "size":  631296
+                "url":  "cs2_esp-3.4.0.exe",
+                "sha256":  "21992872ff3eb4410a6fc6b98ea33f946d523c8edcd2bd158d1466b552f9183a",
+                "size":  629248
             },
-    "notes":  "линия обрывается там, где уходит в землю",
+    "notes":  "карта находится по ближайшей области: mirage, italy и любая точка у стены",
     "loader":  {
-                   "version":  "3.3.9",
-                   "url":  "loader-3.3.9.exe",
-                   "sha256":  "d3a44347b9bab15f9cc0383b3061f0f5dab4907d08b0190324f3e0c98e7fc139",
+                   "version":  "3.4.0",
+                   "url":  "loader-3.4.0.exe",
+                   "sha256":  "870f13a48333f65b33f960a78e40e6ce482858079edadd94e0d828641b9732e6",
                    "size":  222208
                }
 }
