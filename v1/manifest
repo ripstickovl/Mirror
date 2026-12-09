@@ -1,19 +1,19 @@
 {
-    "version":  "4.2.0",
-    "seq":  40200,
+    "version":  "4.2.1",
+    "seq":  40201,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804624448,
+    "expires":  1804625036,
     "exe":  {
-                "url":  "cs_ripstick-4.2.0.exe",
-                "sha256":  "64ca2e981903d69fdb8292de22ccb30b12675a8458a7a3b3aa0ef8d54ad7ccc6",
-                "size":  691712
+                "url":  "cs_ripstick-4.2.1.exe",
+                "sha256":  "358141003b37158f52f1193710f0ca5999d1e7b736cf6571de4298097418b785",
+                "size":  692736
             },
-    "notes":  "4.2.0: звуковой ESP (шаги, выстрелы, дефьюз) + радар",
+    "notes":  "4.2.1: ложное \u0027netvars dead\u0027 из меню, тихий опрос при малом лобби, счетчики snd/rdr в [dbg]",
     "loader":  {
-                   "version":  "4.2.0",
-                   "url":  "loader-4.2.0.exe",
-                   "sha256":  "09bab07a6558804b63a4339b3c9a04ab1c208b9b9e9343f78512d0df0ac9b898",
+                   "version":  "4.2.1",
+                   "url":  "loader-4.2.1.exe",
+                   "sha256":  "3779fb3a1fbfbcece6fb68bd5d64656daebdee31d6e3e3257c8834fd6beb6cb8",
                    "size":  230912
                }
 }
