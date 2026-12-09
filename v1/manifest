@@ -1,19 +1,19 @@
 {
-    "version":  "4.0.0",
-    "seq":  40000,
+    "version":  "4.1.0",
+    "seq":  40100,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804621611,
+    "expires":  1804623408,
     "exe":  {
-                "url":  "cs_ripstick-4.0.0.exe",
-                "sha256":  "88c15f03b10240248c614e05b0c7cd759e2aa92cd412fcd168c7b1a04424d069",
-                "size":  685568
+                "url":  "cs_ripstick-4.1.0.exe",
+                "sha256":  "2199354cd244688759936a9f6b3d089fe0650a7c4e91cb5da7b8dcb25af7a6c0",
+                "size":  686080
             },
-    "notes":  "4.0.0: свой контроллер проверяется, свои не в боксах, боксы не отстают, бомба и таймер вернулись",
+    "notes":  "4.1.0: радар с дальностью, отдача и наблюдатели убраны из сборки",
     "loader":  {
-                   "version":  "4.0.0",
-                   "url":  "loader-4.0.0.exe",
-                   "sha256":  "9180a9a06f50e49a57643738b6559679c3d5bc474fa18e95afbdc1054a0c5e30",
-                   "size":  231424
+                   "version":  "4.1.0",
+                   "url":  "loader-4.1.0.exe",
+                   "sha256":  "31483ae3630d1a63580a8573b9a750b8dac15c2fec98dbdb169e96ec3039a276",
+                   "size":  230400
                }
 }
