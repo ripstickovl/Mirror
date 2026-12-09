@@ -1,19 +1,19 @@
 {
-    "version":  "3.4.0",
-    "seq":  30400,
+    "version":  "3.8.9",
+    "seq":  30809,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804379018,
+    "expires":  1804620862,
     "exe":  {
-                "url":  "cs2_esp-3.4.0.exe",
-                "sha256":  "21992872ff3eb4410a6fc6b98ea33f946d523c8edcd2bd158d1466b552f9183a",
-                "size":  629248
+                "url":  "cs_ripstick-3.8.9.exe",
+                "sha256":  "c41d3eb88bb9f62e47dbfbaa9156c36895f760bfe26c6fea842c24784042405f",
+                "size":  678400
             },
-    "notes":  "карта находится по ближайшей области: mirage, italy и любая точка у стены",
+    "notes":  "боксы больше не цепляют своих: фильтр команды и проверка списка контроллеров",
     "loader":  {
-                   "version":  "3.4.0",
-                   "url":  "loader-3.4.0.exe",
-                   "sha256":  "870f13a48333f65b33f960a78e40e6ce482858079edadd94e0d828641b9732e6",
-                   "size":  222208
+                   "version":  "3.8.9",
+                   "url":  "loader-3.8.9.exe",
+                   "sha256":  "08bdb27ff1c3d08e0ab65ad14559de374ba359b15d585d25255b1e5788fa455b",
+                   "size":  231424
                }
 }
