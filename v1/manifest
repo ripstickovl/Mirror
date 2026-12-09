@@ -1,19 +1,19 @@
 {
-    "version":  "4.2.1",
-    "seq":  40201,
+    "version":  "4.3.0",
+    "seq":  40300,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804625036,
+    "expires":  1804625526,
     "exe":  {
-                "url":  "cs_ripstick-4.2.1.exe",
-                "sha256":  "358141003b37158f52f1193710f0ca5999d1e7b736cf6571de4298097418b785",
-                "size":  692736
+                "url":  "cs_ripstick-4.3.0.exe",
+                "sha256":  "118a850eaf66fa8137fff8175608bdd84ff35126c97a120ab1e120837323cb2d",
+                "size":  693248
             },
-    "notes":  "4.2.1: ложное \u0027netvars dead\u0027 из меню, тихий опрос при малом лобби, счетчики snd/rdr в [dbg]",
+    "notes":  "4.3.0: звук — метка у края экрана вместо колец над боксом, на радаре только выстрел и дефьюз",
     "loader":  {
-                   "version":  "4.2.1",
-                   "url":  "loader-4.2.1.exe",
-                   "sha256":  "3779fb3a1fbfbcece6fb68bd5d64656daebdee31d6e3e3257c8834fd6beb6cb8",
+                   "version":  "4.3.0",
+                   "url":  "loader-4.3.0.exe",
+                   "sha256":  "5c3088702b6d606e5ed0a424083fc676d863e6f2bba65082f7c99dca8dc225c3",
                    "size":  230912
                }
 }
