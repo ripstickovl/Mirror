@@ -1,19 +1,19 @@
 {
-    "version":  "3.8.9",
-    "seq":  30809,
+    "version":  "4.0.0",
+    "seq":  40000,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804620862,
+    "expires":  1804621611,
     "exe":  {
-                "url":  "cs_ripstick-3.8.9.exe",
-                "sha256":  "c41d3eb88bb9f62e47dbfbaa9156c36895f760bfe26c6fea842c24784042405f",
-                "size":  678400
+                "url":  "cs_ripstick-4.0.0.exe",
+                "sha256":  "88c15f03b10240248c614e05b0c7cd759e2aa92cd412fcd168c7b1a04424d069",
+                "size":  685568
             },
-    "notes":  "боксы больше не цепляют своих: фильтр команды и проверка списка контроллеров",
+    "notes":  "4.0.0: свой контроллер проверяется, свои не в боксах, боксы не отстают, бомба и таймер вернулись",
     "loader":  {
-                   "version":  "3.8.9",
-                   "url":  "loader-3.8.9.exe",
-                   "sha256":  "08bdb27ff1c3d08e0ab65ad14559de374ba359b15d585d25255b1e5788fa455b",
+                   "version":  "4.0.0",
+                   "url":  "loader-4.0.0.exe",
+                   "sha256":  "9180a9a06f50e49a57643738b6559679c3d5bc474fa18e95afbdc1054a0c5e30",
                    "size":  231424
                }
 }
