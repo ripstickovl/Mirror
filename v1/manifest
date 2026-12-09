@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.0",
-    "seq":  40700,
+    "version":  "4.7.1",
+    "seq":  40701,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804632511,
+    "expires":  1804633267,
     "exe":  {
-                "url":  "cs_ripstick-4.7.0.exe",
-                "sha256":  "443d0e9fbdc916e3241e09633093cb5b974351e15d8acacf7d7ac29446a91761",
-                "size":  804864
+                "url":  "cs_ripstick-4.7.1.exe",
+                "sha256":  "53d0702cc2e35f63c7962b645875c6a803b8dec5b5c9674901853b4d456e2af6",
+                "size":  807424
             },
-    "notes":  "4.7.0: настоящая коллизия карты - превью броска отскакивает от стен",
+    "notes":  "4.7.1: пол по коллизии карты, упругость из игры, калибровка модели броска в лог",
     "loader":  {
-                   "version":  "4.7.0",
-                   "url":  "loader-4.7.0.exe",
-                   "sha256":  "59461f277b005dd4c12fe5997a147ec0caeb9da7d231a08dfca77338299fbb47",
+                   "version":  "4.7.1",
+                   "url":  "loader-4.7.1.exe",
+                   "sha256":  "9f4d3cf1d5de34254d7ba25cb171f8d46f26b2d78ad4b573b730a7fca9e4de64",
                    "size":  232448
                }
 }
