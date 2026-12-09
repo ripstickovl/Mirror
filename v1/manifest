@@ -1,19 +1,19 @@
 {
-    "version":  "4.1.0",
-    "seq":  40100,
+    "version":  "4.2.0",
+    "seq":  40200,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804623408,
+    "expires":  1804624448,
     "exe":  {
-                "url":  "cs_ripstick-4.1.0.exe",
-                "sha256":  "2199354cd244688759936a9f6b3d089fe0650a7c4e91cb5da7b8dcb25af7a6c0",
-                "size":  686080
+                "url":  "cs_ripstick-4.2.0.exe",
+                "sha256":  "64ca2e981903d69fdb8292de22ccb30b12675a8458a7a3b3aa0ef8d54ad7ccc6",
+                "size":  691712
             },
-    "notes":  "4.1.0: радар с дальностью, отдача и наблюдатели убраны из сборки",
+    "notes":  "4.2.0: звуковой ESP (шаги, выстрелы, дефьюз) + радар",
     "loader":  {
-                   "version":  "4.1.0",
-                   "url":  "loader-4.1.0.exe",
-                   "sha256":  "31483ae3630d1a63580a8573b9a750b8dac15c2fec98dbdb169e96ec3039a276",
-                   "size":  230400
+                   "version":  "4.2.0",
+                   "url":  "loader-4.2.0.exe",
+                   "sha256":  "09bab07a6558804b63a4339b3c9a04ab1c208b9b9e9343f78512d0df0ac9b898",
+                   "size":  230912
                }
 }
