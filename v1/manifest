@@ -1,19 +1,19 @@
 {
-    "version":  "4.4.0",
-    "seq":  40400,
+    "version":  "4.5.0",
+    "seq":  40500,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804626400,
+    "expires":  1804627001,
     "exe":  {
-                "url":  "cs_ripstick-4.4.0.exe",
-                "sha256":  "3f6653406a14863e8f01dad9a95e3c4ab0958bc56e45ee81b42b6fee9fce63a3",
-                "size":  695808
+                "url":  "cs_ripstick-4.5.0.exe",
+                "sha256":  "84220acd00415e0658910764385a316fd5fec9f30b9b2e26424f49b1e6e2833c",
+                "size":  698368
             },
-    "notes":  "4.4.0: заливка по частям тела со своими цветами, мягкая/контурная заливка, свечение бокса, вкладка ТЕЛО",
+    "notes":  "4.5.0: превью-модель в панели — клик по части тела включает и красит её",
     "loader":  {
-                   "version":  "4.4.0",
-                   "url":  "loader-4.4.0.exe",
-                   "sha256":  "7b13286ade05b7a0c0764fb4d6a38368b6185df648a20d15036aae4bc123ef94",
-                   "size":  231936
+                   "version":  "4.5.0",
+                   "url":  "loader-4.5.0.exe",
+                   "sha256":  "6389c63af81acfb424d740abab48594d4eafba17fe22f2f44ae753e14a1624f2",
+                   "size":  232448
                }
 }
