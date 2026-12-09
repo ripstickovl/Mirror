@@ -1,19 +1,19 @@
 {
-    "version":  "4.6.1",
-    "seq":  40601,
+    "version":  "4.6.2",
+    "seq":  40602,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804628586,
+    "expires":  1804629026,
     "exe":  {
-                "url":  "cs_ripstick-4.6.1.exe",
-                "sha256":  "718ab390fc1662aca66dc372b97a7a09b09361d954c2ed7d58791e6a43306902",
+                "url":  "cs_ripstick-4.6.2.exe",
+                "sha256":  "c5251cc748cb641bc06e5408d7f79f6cfacef38588c2946774d92d164693b7ca",
                 "size":  727040
             },
-    "notes":  "4.6.1: круги шагов считались с нулевым радиусом, превью броска показывает время/дистанцию/силу",
+    "notes":  "4.6.2: дуга больше не проваливается под карту, когда пола под точкой нет",
     "loader":  {
-                   "version":  "4.6.1",
-                   "url":  "loader-4.6.1.exe",
-                   "sha256":  "bceab9253a8c17fda5b5485a156ceb537fc58136e93fca10d86ed0082849e9ce",
+                   "version":  "4.6.2",
+                   "url":  "loader-4.6.2.exe",
+                   "sha256":  "bcb9b69d612af113dee29e4f4cab07422af5666f4f530f871e68e720c337c9d9",
                    "size":  232448
                }
 }
