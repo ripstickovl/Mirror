@@ -1,19 +1,19 @@
 {
-    "version":  "4.5.0",
-    "seq":  40500,
+    "version":  "4.6.0",
+    "seq":  40600,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804627001,
+    "expires":  1804627735,
     "exe":  {
-                "url":  "cs_ripstick-4.5.0.exe",
-                "sha256":  "84220acd00415e0658910764385a316fd5fec9f30b9b2e26424f49b1e6e2833c",
-                "size":  698368
+                "url":  "cs_ripstick-4.6.0.exe",
+                "sha256":  "e11d86e9baf5412e1ca03d3f34c86b637d4cca1e0097d88216189d608ba920e5",
+                "size":  727040
             },
-    "notes":  "4.5.0: превью-модель в панели — клик по части тела включает и красит её",
+    "notes":  "4.6.0: круги шагов на полу, тускнеет без засветки, резолвер больше не висит в меню",
     "loader":  {
-                   "version":  "4.5.0",
-                   "url":  "loader-4.5.0.exe",
-                   "sha256":  "6389c63af81acfb424d740abab48594d4eafba17fe22f2f44ae753e14a1624f2",
+                   "version":  "4.6.0",
+                   "url":  "loader-4.6.0.exe",
+                   "sha256":  "d8655fd33a1148248372198bc0b85aa0db98c402f221fe838677e3d1e8514a48",
                    "size":  232448
                }
 }
