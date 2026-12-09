@@ -1,19 +1,19 @@
 {
-    "version":  "4.6.2",
-    "seq":  40602,
+    "version":  "4.7.0",
+    "seq":  40700,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804629026,
+    "expires":  1804632511,
     "exe":  {
-                "url":  "cs_ripstick-4.6.2.exe",
-                "sha256":  "c5251cc748cb641bc06e5408d7f79f6cfacef38588c2946774d92d164693b7ca",
-                "size":  727040
+                "url":  "cs_ripstick-4.7.0.exe",
+                "sha256":  "443d0e9fbdc916e3241e09633093cb5b974351e15d8acacf7d7ac29446a91761",
+                "size":  804864
             },
-    "notes":  "4.6.2: дуга больше не проваливается под карту, когда пола под точкой нет",
+    "notes":  "4.7.0: настоящая коллизия карты - превью броска отскакивает от стен",
     "loader":  {
-                   "version":  "4.6.2",
-                   "url":  "loader-4.6.2.exe",
-                   "sha256":  "bcb9b69d612af113dee29e4f4cab07422af5666f4f530f871e68e720c337c9d9",
+                   "version":  "4.7.0",
+                   "url":  "loader-4.7.0.exe",
+                   "sha256":  "59461f277b005dd4c12fe5997a147ec0caeb9da7d231a08dfca77338299fbb47",
                    "size":  232448
                }
 }
