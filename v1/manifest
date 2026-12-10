@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.6",
-    "seq":  40706,
+    "version":  "4.7.7",
+    "seq":  40707,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804670320,
+    "expires":  1804670504,
     "exe":  {
-                "url":  "cs_ripstick-4.7.6.exe",
-                "sha256":  "1826f8e05a79d3b634893991e40cfbe454f4e0c2e4c4197c7c5535825c1d3fdd",
-                "size":  809472
+                "url":  "cs_ripstick-4.7.7.exe",
+                "sha256":  "b6bbc269b07dc23fb0b01d8079b0a5c52efcd592c7b06190756e332fabb348d7",
+                "size":  812032
             },
-    "notes":  "4.7.6: проверка дуги в логе (pred/real в метрах), метатель определяется по дистанции спавна",
+    "notes":  "4.7.7: проверка дуги наконец вызывается (была мертвым кодом)",
     "loader":  {
-                   "version":  "4.7.6",
-                   "url":  "loader-4.7.6.exe",
-                   "sha256":  "7873a0638acb8a642f6c13cd3fad55370b86a1919ab07c2e045f1ef6bf3a27ff",
+                   "version":  "4.7.7",
+                   "url":  "loader-4.7.7.exe",
+                   "sha256":  "87a28f7c21ac4fac52b393ff8ae6e55bdeae6acf8aa604ed6149c462527fc219",
                    "size":  232448
                }
 }
