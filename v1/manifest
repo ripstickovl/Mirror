@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.2",
-    "seq":  40702,
+    "version":  "4.7.3",
+    "seq":  40703,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804668841,
+    "expires":  1804669299,
     "exe":  {
-                "url":  "cs_ripstick-4.7.2.exe",
-                "sha256":  "17d17030f8ca60fc64028e5020a4604b3b681061841a14499b5aabade4a61285",
-                "size":  807936
+                "url":  "cs_ripstick-4.7.3.exe",
+                "sha256":  "ffc7cd37d6d94a5cc4739a0a530d1c433be33c098fb08c8e37dd597b186beb09",
+                "size":  808960
             },
-    "notes":  "4.7.2: скорость броска по факту (675), упругость и трение из живой гранаты",
+    "notes":  "4.7.3: бросок учитывает скорость бега (x1.25), лог пишет метателя и долю скорости",
     "loader":  {
-                   "version":  "4.7.2",
-                   "url":  "loader-4.7.2.exe",
-                   "sha256":  "f0317dab7c57aacf81e0312cbfb7d1a070bbb29b3ada418bebbbc530f6aacd5b",
+                   "version":  "4.7.3",
+                   "url":  "loader-4.7.3.exe",
+                   "sha256":  "0460c84162e202a2fdb72a5e80c196e747b51df32f47be5bb3dd721048ae06b0",
                    "size":  232448
                }
 }
