@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.3",
-    "seq":  40703,
+    "version":  "4.7.4",
+    "seq":  40704,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804669299,
+    "expires":  1804669641,
     "exe":  {
-                "url":  "cs_ripstick-4.7.3.exe",
-                "sha256":  "ffc7cd37d6d94a5cc4739a0a530d1c433be33c098fb08c8e37dd597b186beb09",
+                "url":  "cs_ripstick-4.7.4.exe",
+                "sha256":  "f10285879377d27ab1aaa0e4418e3bae73abb1c7009508670ad95cf35f0dd50d",
                 "size":  808960
             },
-    "notes":  "4.7.3: бросок учитывает скорость бега (x1.25), лог пишет метателя и долю скорости",
+    "notes":  "4.7.4: бросок не идёт по прицелу - движок загибает его на 10 градусов к горизонту, теперь так же",
     "loader":  {
-                   "version":  "4.7.3",
-                   "url":  "loader-4.7.3.exe",
-                   "sha256":  "0460c84162e202a2fdb72a5e80c196e747b51df32f47be5bb3dd721048ae06b0",
+                   "version":  "4.7.4",
+                   "url":  "loader-4.7.4.exe",
+                   "sha256":  "24986a7cac309e0dade11033e48965330c3a66d05dcbf8ae7a35f85390d14d15",
                    "size":  232448
                }
 }
