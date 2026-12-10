@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.5",
-    "seq":  40705,
+    "version":  "4.7.6",
+    "seq":  40706,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804670122,
+    "expires":  1804670320,
     "exe":  {
-                "url":  "cs_ripstick-4.7.5.exe",
-                "sha256":  "5670fb00fe899e81bb61d365e992fb670fe45b2dcb93d96995164c29193d7a29",
+                "url":  "cs_ripstick-4.7.6.exe",
+                "sha256":  "1826f8e05a79d3b634893991e40cfbe454f4e0c2e4c4197c7c5535825c1d3fdd",
                 "size":  809472
             },
-    "notes":  "4.7.5: трайл - линия с затуханием вместо точек, 160 точек, живая дуга с отскоками от стен",
+    "notes":  "4.7.6: проверка дуги в логе (pred/real в метрах), метатель определяется по дистанции спавна",
     "loader":  {
-                   "version":  "4.7.5",
-                   "url":  "loader-4.7.5.exe",
-                   "sha256":  "45842ed8e3182cd4dc7ea4a35b46f163b8e7df3832ed0c85da03d798cb4d77b1",
+                   "version":  "4.7.6",
+                   "url":  "loader-4.7.6.exe",
+                   "sha256":  "7873a0638acb8a642f6c13cd3fad55370b86a1919ab07c2e045f1ef6bf3a27ff",
                    "size":  232448
                }
 }
