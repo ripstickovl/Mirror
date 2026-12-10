@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.7",
-    "seq":  40707,
+    "version":  "4.7.8",
+    "seq":  40708,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804670504,
+    "expires":  1804670669,
     "exe":  {
-                "url":  "cs_ripstick-4.7.7.exe",
-                "sha256":  "b6bbc269b07dc23fb0b01d8079b0a5c52efcd592c7b06190756e332fabb348d7",
-                "size":  812032
+                "url":  "cs_ripstick-4.7.8.exe",
+                "sha256":  "dda136a09a0fd2c684b2cdffae69f194f32a514b9e721a59ee9b8035d3118012",
+                "size":  832000
             },
-    "notes":  "4.7.7: проверка дуги наконец вызывается (была мертвым кодом)",
+    "notes":  "4.7.8: фикс падения - буфер трайла был на 12 точек, писалось 160",
     "loader":  {
-                   "version":  "4.7.7",
-                   "url":  "loader-4.7.7.exe",
-                   "sha256":  "87a28f7c21ac4fac52b393ff8ae6e55bdeae6acf8aa604ed6149c462527fc219",
+                   "version":  "4.7.8",
+                   "url":  "loader-4.7.8.exe",
+                   "sha256":  "58509cb1fb8ac8d313f2e5510165c4bf691d72a172056654f92060a1e750d657",
                    "size":  232448
                }
 }
