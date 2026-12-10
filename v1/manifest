@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.1",
-    "seq":  40701,
+    "version":  "4.7.2",
+    "seq":  40702,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804633267,
+    "expires":  1804668841,
     "exe":  {
-                "url":  "cs_ripstick-4.7.1.exe",
-                "sha256":  "53d0702cc2e35f63c7962b645875c6a803b8dec5b5c9674901853b4d456e2af6",
-                "size":  807424
+                "url":  "cs_ripstick-4.7.2.exe",
+                "sha256":  "17d17030f8ca60fc64028e5020a4604b3b681061841a14499b5aabade4a61285",
+                "size":  807936
             },
-    "notes":  "4.7.1: пол по коллизии карты, упругость из игры, калибровка модели броска в лог",
+    "notes":  "4.7.2: скорость броска по факту (675), упругость и трение из живой гранаты",
     "loader":  {
-                   "version":  "4.7.1",
-                   "url":  "loader-4.7.1.exe",
-                   "sha256":  "9f4d3cf1d5de34254d7ba25cb171f8d46f26b2d78ad4b573b730a7fca9e4de64",
+                   "version":  "4.7.2",
+                   "url":  "loader-4.7.2.exe",
+                   "sha256":  "f0317dab7c57aacf81e0312cbfb7d1a070bbb29b3ada418bebbbc530f6aacd5b",
                    "size":  232448
                }
 }
