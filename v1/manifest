@@ -1,19 +1,19 @@
 {
-    "version":  "4.7.4",
-    "seq":  40704,
+    "version":  "4.7.5",
+    "seq":  40705,
     "min_loader":  "1.0.0",
     "channel":  "stable",
-    "expires":  1804669641,
+    "expires":  1804670122,
     "exe":  {
-                "url":  "cs_ripstick-4.7.4.exe",
-                "sha256":  "f10285879377d27ab1aaa0e4418e3bae73abb1c7009508670ad95cf35f0dd50d",
-                "size":  808960
+                "url":  "cs_ripstick-4.7.5.exe",
+                "sha256":  "5670fb00fe899e81bb61d365e992fb670fe45b2dcb93d96995164c29193d7a29",
+                "size":  809472
             },
-    "notes":  "4.7.4: бросок не идёт по прицелу - движок загибает его на 10 градусов к горизонту, теперь так же",
+    "notes":  "4.7.5: трайл - линия с затуханием вместо точек, 160 точек, живая дуга с отскоками от стен",
     "loader":  {
-                   "version":  "4.7.4",
-                   "url":  "loader-4.7.4.exe",
-                   "sha256":  "24986a7cac309e0dade11033e48965330c3a66d05dcbf8ae7a35f85390d14d15",
+                   "version":  "4.7.5",
+                   "url":  "loader-4.7.5.exe",
+                   "sha256":  "45842ed8e3182cd4dc7ea4a35b46f163b8e7df3832ed0c85da03d798cb4d77b1",
                    "size":  232448
                }
 }
